@@ -6,6 +6,7 @@ const line = "By December 2027, AI agents will outbuy every Bitcoin ETF combined
 const characterCount = Array.from(line).length;
 assert(characterCount >= 1 && characterCount <= 180, "Entry must contain 1–180 characters.");
 assert(line.trim().length > 0, "Entry must not be only whitespace.");
+assert.equal(line, line.trim(), "Entry must not contain leading or trailing whitespace.");
 assert(!/[\r\n]/u.test(line), "Entry must stay on one line.");
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";

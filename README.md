@@ -18,7 +18,7 @@ Requires Node.js 22.18 or later. Uses only the Node.js standard library and make
 node main.ts
 ```
 
-Writes exactly the entry above as UTF-8 to `entry.txt` inside `MAKEFUN_OUTPUT_DIR` (default `/output`), creating the directory if needed. The file has no trailing newline. The program asserts the 1–180 character limit, non-whitespace content, and single-line format before writing.
+Writes exactly the entry above as UTF-8 to `entry.txt` inside `MAKEFUN_OUTPUT_DIR` (default `/output`), creating the directory if needed and overwriting any existing `entry.txt`. The file has no trailing newline. The program asserts the 1–180 character limit, non-whitespace content, no leading or trailing whitespace, and single-line format before writing.
 
 To choose an output directory:
 
